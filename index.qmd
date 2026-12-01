@@ -57,7 +57,7 @@ format:
         </div>
       </div>
     </section>
-
+<!-- 
     <section class="home-special-area" aria-labelledby="home-special-title">
       <a class="home-special" href="special/crepe-party-autumn26/">
         <span class="home-special-media">
@@ -73,7 +73,7 @@ format:
         </span>
       </a>
     </section>
-
+-->
     <section id="menu" class="menu-area" aria-labelledby="menu-title">
       <div class="section-intro">
         <span class="section-tag">WHAT'S COOKING?</span>
